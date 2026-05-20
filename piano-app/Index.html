@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PianoVerse: tutoriais, partituras e aulas de piano para todos os níveis." />
+  <title>PianoVerse - Aprenda Piano de Verdade</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="hero" id="hero">
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__particles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <nav class="navbar" aria-label="Navegação principal">
+      <a href="Index.html" class="navbar__logo" aria-label="PianoVerse - página inicial">
+        <span class="navbar__logo-icon" aria-hidden="true">♪</span>
+        Piano<em>Verse</em>
+      </a>
+
+      <ul class="navbar__links" role="list">
+        <li><a href="#tutorials">Tutoriais</a></li>
+        <li><a href="#musicas">Músicas</a></li>
+        <li><a href="#partituras">Partituras</a></li>
+      </ul>
+
+      <div class="navbar__actions">
+        <a href="login.html" class="btn btn--ghost">Entrar</a>
+        <a href="register.html" class="btn btn--primary">Criar conta</a>
+      </div>
+
+      <button class="navbar__hamburger" type="button" aria-label="Abrir menu" aria-controls="mobileMenu" aria-expanded="false" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav aria-label="Menu mobile">
+        <ul role="list">
+          <li><a href="#tutorials" class="mobile-menu__link">Tutoriais</a></li>
+          <li><a href="#musicas" class="mobile-menu__link">Músicas</a></li>
+          <li><a href="#partituras" class="mobile-menu__link">Partituras</a></li>
+          <li><a href="login.html" class="mobile-menu__link">Entrar</a></li>
+          <li><a href="register.html" class="btn btn--primary mobile-menu__cta">Criar conta</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow">
+        <span class="hero__eyebrow-dot" aria-hidden="true"></span>
+        A plataforma de piano mais elegante do Brasil
+      </p>
+
+      <h1 class="hero__title">
+        Transforme seu toque<br />
+        <em>em arte.</em>
+      </h1>
+
+      <p class="hero__subtitle">
+        Tutoriais, partituras e vídeo-aulas para todos os níveis,
+        do iniciante ao intérprete avançado.
+      </p>
+
+      <form class="search-bar" role="search" id="searchForm">
+        <span class="search-bar__icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </span>
+        <input
+          type="search"
+          id="heroSearch"
+          class="search-bar__input"
+          placeholder="Buscar música, compositor ou nível..."
+          aria-label="Buscar no PianoVerse"
+          autocomplete="off"
+        />
+        <button class="search-bar__btn" type="submit">Buscar</button>
+      </form>
+
+      <div class="search-suggestions" aria-label="Buscas populares">
+        <span class="search-suggestions__label">Popular:</span>
+        <button class="search-tag" type="button" data-query="Beethoven">Beethoven</button>
+        <button class="search-tag" type="button" data-query="Jazz">Jazz</button>
+        <button class="search-tag" type="button" data-query="Iniciante">Iniciante</button>
+        <button class="search-tag" type="button" data-query="Chopin">Chopin</button>
+      </div>
+    </div>
+
+    <a class="hero__scroll-hint" href="#musicas" aria-label="Ir para músicas populares">
+      <span class="hero__scroll-line" aria-hidden="true"></span>
+      <span class="hero__scroll-text">role para baixo</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="stats" aria-label="Números da plataforma">
+      <div class="stats__container">
+        <div class="stats__item">
+          <span class="stats__number" data-target="12400">0</span>
+          <span class="stats__label">Alunos ativos</span>
+        </div>
+        <div class="stats__divider" aria-hidden="true"></div>
+        <div class="stats__item">
+          <span class="stats__number" data-target="340">0</span>
+          <span class="stats__label">Músicas disponíveis</span>
+        </div>
+        <div class="stats__divider" aria-hidden="true"></div>
+        <div class="stats__item">
+          <span class="stats__number" data-target="98">0</span>
+          <span class="stats__label">% de satisfação</span>
+        </div>
+        <div class="stats__divider" aria-hidden="true"></div>
+        <div class="stats__item">
+          <span class="stats__number" data-target="60">0</span>
+          <span class="stats__label">Professores parceiros</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-band" id="tutorials" aria-labelledby="tutorials-titulo">
+      <div>
+        <p class="section-eyebrow">Aprendizado guiado</p>
+        <h2 class="section-title" id="tutorials-titulo">Aulas organizadas por objetivo</h2>
+      </div>
+      <p class="section-subtitle">
+        Comece por técnica, leitura, harmonia ou repertório. Cada trilha foi pensada para evoluir sem pular etapas.
+      </p>
+    </section>
+
+    <section class="musicas" id="musicas" aria-labelledby="musicas-titulo">
+      <div class="section-header">
+        <p class="section-eyebrow">Repertório em destaque</p>
+        <h2 class="section-title" id="musicas-titulo">Músicas populares</h2>
+        <p class="section-subtitle">Escolha uma peça e comece a aprender hoje mesmo.</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filtrar músicas por nível">
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+        <button class="filter-btn" type="button" data-filter="iniciante" aria-pressed="false">Iniciante</button>
+        <button class="filter-btn" type="button" data-filter="intermediario" aria-pressed="false">Intermediário</button>
+        <button class="filter-btn" type="button" data-filter="avancado" aria-pressed="false">Avançado</button>
+      </div>
+
+      <div class="cards-grid" id="cardsGrid" role="list">
+        <article class="card" role="listitem" data-level="iniciante" data-genre="classico">
+          <div class="card__img-wrap">
+            <img src="../assets/videos/images/Fundo.png" class="card__img" loading="lazy" onerror="this.hidden=true" />
+            <div class="card__img-placeholder" aria-hidden="true">♪</div>
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="badge badge--green">Iniciante</span>
+              <span class="card__genre">Clássico</span>
+            </div>
+            <h3 class="card__title">Für Elise</h3>
+            <p class="card__composer">Ludwig van Beethoven</p>
+            <div class="card__footer">
+              <div class="card__difficulty" aria-label="Dificuldade: 2 de 5">
+                <span class="filled"></span><span class="filled"></span><span></span><span></span><span></span>
+              </div>
+              <a href="music.html?id=fur-elise" class="btn btn--card">Ver aula</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" role="listitem" data-level="intermediario" data-genre="classico">
+          <div class="card__img-wrap">
+            <img src="../assets/videos/images/Fundo.png" alt="Piano iluminado para Moonlight Sonata" class="card__img" loading="lazy" onerror="this.hidden=true" />
+            <div class="card__img-placeholder" aria-hidden="true">♫</div>
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="badge badge--yellow">Intermediário</span>
+              <span class="card__genre">Clássico</span>
+            </div>
+            <h3 class="card__title">Moonlight Sonata</h3>
+            <p class="card__composer">Ludwig van Beethoven</p>
+            <div class="card__footer">
+              <div class="card__difficulty" aria-label="Dificuldade: 3 de 5">
+                <span class="filled"></span><span class="filled"></span><span class="filled"></span><span></span><span></span>
+              </div>
+              <a href="music.html?id=moonlight" class="btn btn--card">Ver aula</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" role="listitem" data-level="avancado" data-genre="classico">
+          <div class="card__img-wrap">
+            <img src="../assets/videos/images/Wn9XK2t67DMeYq_9wZBZE1RRS8qkzbQEtYtsq2yBy_qk2VWtJBvDAGmppXuVZS-GP2edpzNY_G1IbbtzrCV2dcxMFPKM7tpbD3fEfCdAoGwzCeWI94HlcGWYt2htuxEDlOY6bvearS4ohfLoyP1iKUadY-E1FjHnzOsbsOHzVLazHaO_8SBLnhBXFL5DTLEx.jpg" alt="Partitura do Nocturne de Chopin" class="card__img" loading="lazy" onerror="this.hidden=true" />
+            <div class="card__img-placeholder" aria-hidden="true">♬</div>
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="badge badge--red">Avançado</span>
+              <span class="card__genre">Clássico</span>
+            </div>
+            <h3 class="card__title">Nocturne Op. 9 Nº 2</h3>
+            <p class="card__composer">Frédéric Chopin</p>
+            <div class="card__footer">
+              <div class="card__difficulty" aria-label="Dificuldade: 4 de 5">
+                <span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span></span>
+              </div>
+              <a href="music.html?id=nocturne" class="btn btn--card">Ver aula</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" role="listitem" data-level="iniciante" data-genre="popular">
+          <div class="card__img-wrap">
+            <img src="../assets/videos/images/Wn9XK2t67DMeYq_9wZBZE1RRS8qkzbQEtYtsq2yBy_qk2VWtJBvDAGmppXuVZS-GP2edpzNY_G1IbbtzrCV2dcxMFPKM7tpbD3fEfCdAoGwzCeWI94HlcGWYt2htuxEDlOY6bvearS4ohfLoyP1iKUadY-E1FjHnzOsbsOHzVLazHaO_8SBLnhBXFL5DTLEx.jpg" alt="Piano para River Flows In You" class="card__img" loading="lazy" onerror="this.hidden=true" />
+            <div class="card__img-placeholder" aria-hidden="true">♪</div>
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="badge badge--green">Iniciante</span>
+              <span class="card__genre">Contemporâneo</span>
+            </div>
+            <h3 class="card__title">River Flows In You</h3>
+            <p class="card__composer">Yiruma</p>
+            <div class="card__footer">
+              <div class="card__difficulty" aria-label="Dificuldade: 2 de 5">
+                <span class="filled"></span><span class="filled"></span><span></span><span></span><span></span>
+              </div>
+              <a href="music.html?id=river" class="btn btn--card">Ver aula</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" role="listitem" data-level="intermediario" data-genre="jazz">
+          <div class="card__img-wrap">
+            <img src="../assets/videos/images/Wn9XK2t67DMeYq_9wZBZE1RRS8qkzbQEtYtsq2yBy_qk2VWtJBvDAGmppXuVZS-GP2edpzNY_G1IbbtzrCV2dcxMFPKM7tpbD3fEfCdAoGwzCeWI94HlcGWYt2htuxEDlOY6bvearS4ohfLoyP1iKUadY-E1FjHnzOsbsOHzVLazHaO_8SBLnhBXFL5DTLEx.jpg" alt="Piano de jazz para Misty" class="card__img" loading="lazy" onerror="this.hidden=true" />
+            <div class="card__img-placeholder" aria-hidden="true">♩</div>
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="badge badge--yellow">Intermediário</span>
+              <span class="card__genre">Jazz</span>
+            </div>
+            <h3 class="card__title">Misty</h3>
+            <p class="card__composer">Erroll Garner</p>
+            <div class="card__footer">
+              <div class="card__difficulty" aria-label="Dificuldade: 3 de 5">
+                <span class="filled"></span><span class="filled"></span><span class="filled"></span><span></span><span></span>
+              </div>
+              <a href="music.html?id=misty" class="btn btn--card">Ver aula</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" role="listitem" data-level="avancado" data-genre="classico">
+          <div class="card__img-wrap">
+            <img src="../assets/videos/images/Wn9XK2t67DMeYq_9wZBZE1RRS8qkzbQEtYtsq2yBy_qk2VWtJBvDAGmppXuVZS-GP2edpzNY_G1IbbtzrCV2dcxMFPKM7tpbD3fEfCdAoGwzCeWI94HlcGWYt2htuxEDlOY6bvearS4ohfLoyP1iKUadY-E1FjHnzOsbsOHzVLazHaO_8SBLnhBXFL5DTLEx.jpg" alt="Piano para Clair de Lune" class="card__img" loading="lazy" onerror="this.hidden=true" />
+            <div class="card__img-placeholder" aria-hidden="true">☾</div>
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="badge badge--red">Avançado</span>
+              <span class="card__genre">Impressionismo</span>
+            </div>
+            <h3 class="card__title">Clair de Lune</h3>
+            <p class="card__composer">Claude Debussy</p>
+            <div class="card__footer">
+              <div class="card__difficulty" aria-label="Dificuldade: 5 de 5">
+                <span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span>
+              </div>
+              <a href="music.html?id=clair" class="btn btn--card">Ver aula</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-results" id="noResults" hidden>Nenhuma música encontrada para esta busca.</p>
+    </section>
+
+    <section class="feature-band feature-band--right" id="partituras" aria-labelledby="partituras-titulo">
+      <div>
+        <p class="section-eyebrow">Biblioteca</p>
+        <h2 class="section-title" id="partituras-titulo">Partituras para estudar com clareza</h2>
+      </div>
+      <p class="section-subtitle">
+        Encontre peças por compositor, nível ou estilo, com materiais preparados para leitura e prática diária.
+      </p>
+    </section>
+
+    <section class="cta-section" aria-labelledby="cta-titulo">
+      <div class="cta-section__inner">
+        <p class="section-eyebrow">Comece hoje</p>
+        <h2 class="cta-section__title" id="cta-titulo">
+          Sua jornada musical<br /><em>começa agora.</em>
+        </h2>
+        <p class="cta-section__sub">
+          Crie sua conta gratuitamente e acesse as primeiras aulas sem cartão de crédito.
+        </p>
+        <div class="cta-section__actions">
+          <a href="register.html" class="btn btn--primary btn--large">Começar de graça</a>
+          <a href="#musicas" class="btn btn--ghost btn--large">Explorar músicas</a>
+        </div>
+      </div>
+      <div class="piano-keys" aria-hidden="true">
+        <span class="key white"></span><span class="key black"></span>
+        <span class="key white"></span><span class="key black"></span>
+        <span class="key white"></span><span class="key white"></span>
+        <span class="key black"></span><span class="key white"></span>
+        <span class="key black"></span><span class="key white"></span>
+        <span class="key black"></span><span class="key white"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="Index.html" class="navbar__logo">
+          <span aria-hidden="true">♪</span> Piano<em>Verse</em>
+        </a>
+        <p class="footer__tagline">O piano é uma linguagem universal.<br />Nós te ensinamos a falar.</p>
+      </div>
+      <nav class="footer__links" aria-label="Links do rodapé">
+        <div class="footer__col">
+          <h3 class="footer__col-title">Aprender</h3>
+          <ul role="list">
+            <li><a href="#tutorials">Tutoriais</a></li>
+            <li><a href="#musicas">Músicas</a></li>
+            <li><a href="#partituras">Partituras</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__col-title">Conta</h3>
+          <ul role="list">
+            <li><a href="login.html">Entrar</a></li>
+            <li><a href="register.html">Criar conta</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <p class="footer__copy">© 2026 PianoVerse · Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="../js/script.js" defer></script>
+</body>
+</html>
